@@ -1,0 +1,57 @@
+# =============== #
+# Unity .gitignore #
+# =============== #
+
+# Carpetas que no deben ir al repo
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Archivos de VS/Mono
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build de Android/iOS
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.ipa
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+
+# Cache de paquetes
+[Pp]ackages/com.unity.collab-proxy/
+[Pp]ackages/com.unity.analytics/
+[Pp]ackages/com.unity.ide.rider/
+[Pp]ackages/com.unity.ide.visualstudio/
+[Pp]ackages/com.unity.ide.vscode/
+
+# Cache de Rider/JetBrains
+.idea/
+*.iml
+
+# Archivos generados de sistema
+.DS_Store
+Thumbs.db
+
+# Crash reports
+sysinfo.txt
